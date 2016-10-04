@@ -1,6 +1,6 @@
 * Clone this repo `git clone https://github.com/timdownsisarealboy/beanstalk-dropwizard-swagger-example`
 * Install Java 8
- * On [Windowns](https://docs.oracle.com/javase/8/docs/technotes/guides/install/windows_jdk_install.html)
+ * On [Windows](https://docs.oracle.com/javase/8/docs/technotes/guides/install/windows_jdk_install.html)
  * On OSX `brew cask install java`
 * Install Maven
  * On [Windows](https://maven.apache.org/install.html)
